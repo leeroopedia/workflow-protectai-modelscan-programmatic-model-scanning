@@ -1,0 +1,3 @@
+modelscan>=0.8.1
+rich>=13.4.2
+tomlkit>=0.12.3
